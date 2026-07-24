@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio CSS</title>
+    <link rel="stylesheet" href="../Laboratorio CSS/styles.css">
+</head>
+<body>
+    <div class="esfera-fondo cian"></div>
+    <div class="esfera-fondo rosa"></div>
+
+    <div class="tarjeta-login">
+        <h2>Iniciar sesión</h2>
+        <p class="subtitulo">Accede a tu panel de control central</p>
+
+        <form class="formulario-login">
+            <div class="caja-input">
+                <input type="text" required id="usuario" placeholder=" ">
+                <label for="usuario"><i class="fa-solid fa-user"></i>Usuario o Email</label>
+                <div class="linea-borde"></div>
+            </div>
+
+            <div class="caja-input">
+                <input type="password" required id="password" placeholder=" ">
+                <label for="password"><i class="fa-solid fa-lock"></i> contraseña</label>
+                <div class="linea-borde"></div>
+            </div>
+
+            <div class="opciones-recuperacion">
+                <label class="recordar">
+                    <input type="checkbox"> Recordarme
+                </label>
+                <a href="#" class="enlace-olvido">¿Olvidaste tu contraseña?</a>
+            </div>
+
+            <button type="submit" class="btn-ingresar">
+                Ingresar al sistema <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </form>
+    </div>
+    
+</body>
+</html>

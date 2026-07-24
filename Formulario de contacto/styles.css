@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+/* ----tarjeta principal---- */
+.tarjeta {
+    background-color: #0006;
+    width: 350px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 1);
+    text-align: center;
+}
+
+
+/* ---- Imagen de perfil ---- */
+
+.tarjeta-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #007bff;
+    margin-bottom: 15px;
+}
+
+
+/* ---- Textos ---- */
+.tarjeta-nombre {
+    font-size: 25px;
+    color: #333333;
+    margin-bottom: 5px;
+}
+
+.tarjeta-titulo {
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-description {
+    font-size: 15px;
+    color: #000;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* ---- boton interactivo ---- */
+
+
+.tarjeta-boton {
+    display: inline-block;
+    text-decoration: none;
+    background-color: blue;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.tarjeta-boton:hover {
+    background-color: #0056b3;
+}

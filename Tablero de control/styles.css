@@ -1,0 +1,271 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body  {
+    background-color: #0b0f19;
+    color: #f3f4f6;
+    min-height: 100vh;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/*--- Layout estructural ---*/
+
+.layout-dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- barra lateral --- */
+
+.sidebar {
+    width: 260px;
+    background-color: #111827;
+    padding: 30px 20px ;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #1f3937;
+}
+
+.brand {
+    font-size: 20px;
+    font-weight: bold;
+    color: #10b981;
+    margin-bottom: 40px;
+    padding-left: 10px;
+}
+
+.nav-sidebar {
+    list-style: none;
+}
+
+.nav-sidebar a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    width: 100%;
+}
+
+.nav-sidebar li {
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    color: #9ca3af;
+    transition: all 0.2s;
+}
+
+.nav-sidebar li.active, .nav-sidebar li:hover {
+    background-color: #1f2937;
+    color: #fff;
+}
+
+/* --- Contenedor Grid --- */
+
+.contenido-dashboard {
+    flex: 1;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 25px;
+}
+
+/* --- Caja base ---  */
+
+.caja {
+    background-color: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Propiedades de expansion --- */
+
+.widget-grafico {
+    grid-column: 1 / 1;
+    grid-row: 1 / 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.widget-historial {
+    grid-column: 2 / 4;
+}
+
+/* --- Estilos internos de los widgets --- */
+
+.widget-grafico h3, .widget-historial h3 {
+    margin-bottom: 15px;
+    font-size: 25px;
+    color: #9ca3af;
+}
+
+
+.simulador-barra {
+    background-color: #111827;
+    height: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.progreso-interno {
+    background: linear-gradient(90deg, #10b981, #3b82f6);
+    width: 94.2%;
+    height: 100%;
+}
+
+.widget-info h4 {
+    color: #9ca3af;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.widget-info .numero {
+    font-size: 32px;
+    font-weight: bold;
+    color: green;
+    margin-bottom: 5px;
+}
+
+.numero1 {
+    font-size: 32px;
+    color: #fff;
+}
+
+.destacado {
+    border-color: #10b981;
+}
+
+.widget-historial ul {
+    list-style: none;
+}
+
+.widget-historial li {
+    padding: 10px 0;
+    border-bottom: 1px solid #374151;
+    font-size: 14px;
+}
+
+.widget-historial li span {
+    color: #10b981;
+    font-weight: bold
+}
+
+/* --- Adaptación a movíl --- */
+
+@media (max-width: 1024px) {
+
+    .layout-dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        padding: 20px;
+    }
+
+    .contenido-dashboard {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .widget-grafico, .widget-historial, .widget-configuracion {
+        grid-column: auto !important;
+        grid-row: auto !important;
+    }
+}
+
+/* --- Estilos de configuración --- */
+
+.widget-configuracion {
+    grid-column: 2 / 4;
+    display: flex;
+    flex-direction: column;
+}
+
+.widget-configuracion h3 {
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: #9ca3af;
+}
+
+.formulario-config {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.grupo-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.grupo-campo label {
+    font-size: 13px;
+    color: #9ca3af;
+    font-weight: 600;
+}
+
+.grupo-campo input, .grupo-campo select {
+    background-color: #111827;
+    color: #fff;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.grupo-campo input:focus, .grupo-campo select:focus {
+    border-color: #10b981;
+}
+
+.grupo-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 5px 0;
+    font-size: 14px;
+    color: #e5e7eb;
+    cursor: pointer;
+}
+
+.grupo-checkbox input{
+    accent-color: #10b981;
+    width: 16px;
+    height: 16px;
+}
+
+.btn-guardar {
+    background-color: #10b981;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: backgroud-color 0.2s, transform 0.1s;
+    margin-top: 10px;
+}
+
+.btn-guardar:hover {
+    background-color: #059669;
+}
+
+.btn-guardar:active {
+    transform: scale(0.98);
+}
+

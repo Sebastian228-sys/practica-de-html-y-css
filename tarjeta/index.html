@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tarjeta de presentacion</title>
+    <link rel="stylesheet" href="../tarjeta/styles.css">
+</head>
+<body>
+    <form>
+        <h2>formulario de contacto</h2>
+        <div class="for_input">
+            <label for="name">Nombre completo</label>
+            <input type="text" placeholder="Nombre completo"
+            id="nombre">
+        </div>
+
+        <div class="for_input">
+            <label for="email">Email</label>
+            <input type="email" placeholder="ejemplo@gmail.com" id="email">
+        </div>
+
+        <!-- Select y option -->
+        <div class="for_input">
+            <label>Tipo de usuario
+                <select name="typo-of-user" id="user">
+                    <option value="usuario1">Gerente</option>
+                    <option value="usuario2">Empleado</option>
+                    <option value="usuario3">Visitante</option>
+                    <option value="usuario4">Otro</option>
+                </select>
+            </label>
+        </div>
+
+        <!-- Datalist y option -->
+         <div class="for_input">
+            <label>Referente
+                <input list="referente" name="referente">
+                <datalist id="referente" name="type-of-user">
+                    <option value="Amigos"></option>
+                    <option value="Familia"></option>
+                    <option value="Redes"></option>
+                    <option value="Otros"></option>
+                </datalist>
+            </label>
+         </div>
+
+         <!-- textarea -->
+          <div class="for_input">
+            <label for="mensaje">Mensaje</label>
+            <textarea maxlength="300" rows="10" placeholder="Escriba un mensaje..." id="mensaje"></textarea>
+          </div>
+
+          <div>
+            <button type="submit" class="btn-enviar">Enviar</button>
+          </div>
+    </form>
+</body>
+</html>l

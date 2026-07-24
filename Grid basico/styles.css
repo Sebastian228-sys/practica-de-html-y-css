@@ -1,0 +1,124 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #eef2f3;
+    padding: 0;
+}
+
+/* --- barra navegacion --- */
+
+.barra-navegacion {
+    background-color: #1a1a2e;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+}
+
+.logo {
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menu-enlaces {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+.menu-enlaces a {
+    color: #e2e2e2;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    flex-wrap: wrap;
+}
+
+.menu-enlaces a:hover {
+    background-color: #e94560;
+    color: #fff;
+}
+
+/* seccion habilidades */
+
+h2 {
+    background-color: #48e;
+    padding: 5px 6px;
+    border-radius: 7px;
+    margin-bottom: 30px;  
+}
+
+.seccion-habilidades {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.seccion-habilidades h2 {
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.container-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px 1fr));
+    gap: 20px;
+}
+
+.caja-habilidad {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 5px solid #2ecc71;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    text-align: left;
+}
+
+.caja-habilidad h3 {
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+.caja-habilidad p {
+    color: #7f8c8d;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+.caja-habilidad:hover {
+    background-color: #48e3;
+    color: #fff;
+}
+
+
+@media (max-width: 768px) {
+
+    .barra-navegacion {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .menu-enlaces {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .menu-enlaces a {
+        font-size: 14px;
+        padding: 6px 10px;
+    }
+}

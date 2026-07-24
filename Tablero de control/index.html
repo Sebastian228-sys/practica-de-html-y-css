@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablero de control</title>
+    <link rel="stylesheet" href="../Tablero de control/styles.css">
+</head>
+<body>
+    <div class="layout-dashboard">
+        <aside class="sidebar">
+            <div class="brand">SENA-Stats</div>
+            <ul class="nav-sidebar">
+                <li><a href="#widget-resumen" class="active">Resumen</a></li>
+                <li><a href="#widget-rendimiento">Rendimiento</a></li>
+                <li><a href="#widget-config">Configuración</a></li>
+            </ul>
+        </aside>
+
+        <main class="contenido-dashboard">
+            <div class="caja widget-grafico">
+                <h3>Rendimiento del sistema</h3>
+                <div class="simulador-barra">
+                    <div class="progreso-interno"></div>
+                </div>
+                <p>Flujo constante de datos optimizado al 94.2%</p>
+            </div>
+
+            <div class="caja widget-info">
+                <h4>Tareas hechas</h4>
+                <div class="numero1">18 / 24</div>
+                <p>Horas invertidas de cursos</p>
+            </div>
+
+            <div class="caja widget-info destacado">
+                <h4>Estado servidor</h4>
+                <div class="numero">ONLINE</div>
+                <p>Latencia: 14ms</p>
+            </div>
+
+            <div class="caja widget-historial">
+                <h3>Historial de modificaciones</h3>
+                <ul>
+                    <li><span>Ayer</span> - Ajuste de flexbox de barra de navegaciones.</li>
+                    <li><span>Hace 3 días</span> - Creación de rejillas dinámicas con Grid</li>
+                    <li><span>La semana pasada</span> - Optimización de selectores ID y clases.</li>
+                </ul>
+            </div>
+
+                    <div class="caja widget-configuracion">
+            <h3>Configuración del panel</h3>
+
+            <form class="formulario-config">
+                <div class="grupo-campo">
+                    <label for="nombre-usuario">Nombre del administrador</label>
+                    <input type="text" id="nombre-usuario" value="Juan pérez" placeholder="Tu nombre">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="tema-panel">Tema visual</label>
+                    <select id="tema-panel">
+                        <option value="oscuro">Modo oscuro (Predeterminado)</option>
+                        <option value="claro">Modo claro</option>
+                        <option value="alto-contraste">Alto contraste</option>
+                    </select>
+                </div>
+
+                <div class="grupo-checkbox">
+                    <input type="checkbox" id="notificaciones" checked>
+                    <label for="notificaciones">Activar alertas de latencia en tiempo real</label>
+                </div>
+
+                <button type="submit" class="btn-guardar">Guardar cambios</button>
+
+            </form>
+        </div>
+
+        </main>
+</body>
+</html>

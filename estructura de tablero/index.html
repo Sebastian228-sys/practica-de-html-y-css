@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../estructura de tablero/styles.css">
+</head>
+<body>
+
+    <div class="contenedor-dashboard">
+
+        <aside class="barra-lateral">
+            <div class="logo-dashboard">
+                <i class="fa-solid fa-chart-pie"></i> SENA<span>-Stats</span></i>
+            </div>
+            <nav class="menu-lateral">
+                <a href="#" class="item-activo"><i class="fa-solid fa-house"></i> Resumen</a>
+                <a href="#"><i class="fa-solid fa-gauge-high"></i> Rendimiento</a>
+                <a href="#"><i class="fa-solid fa-folder-open"></i> Proyecto</a>
+                <a href="#"><i class="fa-solid fa-gear"></i> Configuración</a>
+            </nav>
+        </aside>
+
+        <main class="contenido-principal">
+            <header class="cabecera-panel">
+                <h2>Tablero de control central</h2>
+                <div class="perfil-usuario">
+                    <i class="fa-solid fa-bell icono-notificacion"></i>
+                    <div class="avatar">Programador</div>
+                </div>
+            </header>
+
+            <section class="rejilla-tarjetas">
+
+                <article class="tarjeta-metrica destacada-ancho">
+                    <div class="encabezado-tarjeta">
+                        <h4>Rendimien del sistema</h4>
+                        <i class="fa-solid fa-microchip icono-rojo"></i>
+                    </div>
+                    <div class="cuerpo-tarjeta">
+                    <div class="barra-progreso-contenedor">
+                        <div class="barra-progreso-llenado"></div>
+                    </div>
+                    <p class="descripcion-metrica">Flujo constante de datos optimizado al 94.2%</p>
+                    </div>
+                </article>
+
+                <article class="tarjeta-metrica">
+                    <div class="encabezado-tarjeta">
+                        <h4>Tareas hechas</h4>
+                        <i class="fa-solid fa-list-check icono-cian"></i>
+                    </div>
+                    <div class="cuerpo tarjeta">
+                        <span class="numero-grande">18 / 24</span>
+                        <p class="descripcion-metrica">Horas invertidas de cursos</p>
+                    </div>
+                </article>
+
+                <article class="tarjeta-metrica">
+                    <div class="encabezado-tarjeta">
+                        <h4>Estado servidor</h4>
+                        <i class="fa-solid fa-server icono-verde"></i>
+                    </div>
+                    <div class="cuerpo-tarjeta">
+                        <span class="tag-estado online">ONLINE</span>
+                        <p class="descripcion-metrica">Tiempo de actividad: 99.9%</p>
+                    </div>
+                </article>
+
+                <article class="tarjeta-metrica destacada-ancho">
+                    <div class="encabezado-tarjeta">
+                        <h4>Consultas SQL recientes</h4>
+                        <i class="fa-solid fa-database icono-morado"></i>
+                    </div>
+                    <div class="cuerpo-tarjeta-lista">
+                        <div class="item-lista">
+                            <span>SELECT * FROM productos;</span>
+                            <span class="tiempo-sql">Hace 2 min</span>
+                        </div>
+                        <div class="item-lista">
+                            <span>UPDATE clientes SET ciudad = 'Medellin';</span>
+                            <span class="tiempo-sql">Hace 15 min</span>
+                        </div>
+                    </div>
+                </article>
+
+            </section>
+        </main>
+
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #0e1111;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* --- zona 3D --- */
+
+.zona-3d {
+    perspective: 1000px;
+}
+
+/* --- tarjeta principal--- */
+
+.tarjeta-producto {
+    background: linear-gradient(135deg, #1f2326 0%, #101214 1000%);
+    width: 340px;
+    padding: 30px;
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+
+ /* --- circulo fondo--- */
+
+.circulo-fondo {
+    position: absolute;
+    top: 15%;
+    left: 15%;
+    width: 220px;
+    height: 220px;
+
+    background: radial-gradient(circle, rgba(255, 60, 60, 0.4) 0%, transparent 70%);
+    border-radius: 50%;
+    z-index: 1;
+
+    opacity: 0;
+    transform: translateZ(-20px);
+
+    transition: opacity 0.5s ease, transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.zona-3d:hover .circulo-fondo {
+    opacity: 0.8;
+    transform: translateZ(10px) scale(1.1);
+}
+
+/* contenedor de la foto */
+
+.contenedor-zapato {
+    position: relative;
+    height: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 3;
+}
+
+.zapato-img {
+    width: 110%;
+    object-fit: contain;
+    filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.7));
+    transform: translateZ(0px rotate(0deg));
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.reflejo-brillo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.15)) 0%, rgba(255, 255, 255, 0) 50%;
+    border-radius: 25px;
+    z-index: 5;
+    pointer-events: none;
+    transition: opacity 0.6s ease;
+    opacity: 0.3;
+}
+
+/* bloque de texto */
+
+.info-producto {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+    z-index: 4;
+    transform: translateZ(40px);
+    transform-style: preserve-3d;
+}
+
+.categoria {
+    color: #ff2a2a;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.info-producto h2 {
+    color: #fff;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.info-producto p {
+    color: #8a9499;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.bloque-compra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    transform: translateZ(50px);
+}
+
+.precio {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.btn-comprar {
+    background-color: #fff;
+    color: #0e1111;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-comprar:hover {
+    background-color: #ff2a2a;
+    color: #fff;
+    box-shadow: 0 10px 20px rgba(255, 42, 42, 0.3);
+}
+
+/* interactividad hover */
+
+.zona-3d:hover .tarjeta-producto {
+    transform: rotateY(20deg) rotateX(15deg);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.zona-3d:hover .zapato-img {
+    transform: translateZ(150px) rotate(-15deg)  translateY(-20px);
+    filter: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.8));
+}
+
+.zona-3d:hover .circulo-fondo {
+    opacity: 0.8;
+    transform: translateZ(10px) scale(1.1); 
+}
+
+.zona-3d:hover .reflejo-brillo {
+    opacity: 0.6;
+}
